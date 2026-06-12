@@ -37,10 +37,10 @@ body {
     line-height: 1.6;
 }
 
-.star {
-    margin: 20px 0;
+star {
+    margin: 10px 0;
     color: pink;
-    font-size: 20px;
+    font-size: 10px;
 }
 
 .old-price {
