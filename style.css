@@ -55,7 +55,7 @@ body {
 }
 
 .left button {
-    margin-top: 60px;
+    margin-top: 20px;
     padding: 15px 30px;
     border: none;
     background: lightskyblue;
@@ -63,6 +63,10 @@ body {
     font-size: 18px;
     cursor: pointer;
     border-radius: 8px;
+}
+
+.left button:hover {
+    background: gold;
 }
 
 .right {
@@ -88,6 +92,7 @@ body {
 
 .right img {
     width: 400px;
+    background: pink;
     z-index: 1;
 }
 
@@ -105,4 +110,8 @@ body {
     color: whitesmoke;
     border-radius: 25px;
     cursor: pointer;
+}
+
+.login:hover {
+    background: gold
 }
